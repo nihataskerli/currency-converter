@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valyuta Dəyişdir</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <div class="logo">
+                <img src="./banka.svg" alt="logo" style="height: 30px;">
+            </div>
+            <ul class="nav-links">
+                <li>BANK</li>
+                <li>BİZNES</li>
+                <li>FƏRDİ</li>
+                <li>KART</li>
+                <li>ONLİNE</li>
+                <li>MÜRACİƏT</li>
+                <li>HAQQIMIZDA</li>
+            </ul>
+            <button class="login-btn">LOGİN</button>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <p id="error-msg"></p>
+
+        <h1 class="main-title">Valyuta dəyişdir</h1>
+
+        <div class="converter-wrapper">
+            
+            <div class="card">
+                <p class="input-label">Daxil et/Dəyiş</p>
+                <div class="currency-selectors" id="left-currency">
+                    <button class="active">RUB</button>
+                    <button>USD</button>
+                    <button>EUR</button>
+                    <button>GBP</button>
+                </div>
+                <div class="input-box">
+                    <input type="text" id="left-input" value="1">
+                    <p id="left-rate-info" class="rate-info">Yüklənir...</p>
+                </div>
+            </div>
+
+            
+            <div class="card">
+                <p class="input-label">Daxil et/Dəyiş</p>
+                <div class="currency-selectors" id="right-currency">
+                    <button>RUB</button>
+                    <button class="active">USD</button>
+                    <button>EUR</button>
+                    <button>GBP</button>
+                </div>
+                <div class="input-box">
+                    <input type="text" id="right-input">
+                    <p id="right-rate-info" class="rate-info">Yüklənir...</p>
+                </div>
+            </div>
+
+            
+            <div class="bank-card">
+                <p class="input-label">Hansı bank?</p>
+                <div class="bank-selectors">
+                    <button id="ABC">ABC</button>
+                    <button id="NEW" class="active">NEW</button>
+                    <button id="AME">AME</button>
+                    <button id="RED">RED</button>
+                </div>
+                
+                <div class="price-box">
+                    <div class="price-label">BUY</div>
+                    <div class="price-value" id="buy-val">0.0000</div>
+                </div>
+                
+                <div class="price-box">
+                    <div class="price-label">SELL</div>
+                    <div class="price-value" id="sell-val">0.0000</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
